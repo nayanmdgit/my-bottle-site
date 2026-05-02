@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Hydro Flask Standard",
+    "brand": "Hydro Flask",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "price": 35,
+    "usageDuration": "5-10 years",
+    "hotWaterSafe": true,
+    "coldWaterSafe": true,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8"
+  },
+  {
+    "id": 2,
+    "name": "Nalgene Wide Mouth",
+    "brand": "Nalgene",
+    "capacity": "1000ml",
+    "material": "BPA-Free Plastic",
+    "price": 12,
+    "usageDuration": "2-5 years",
+    "hotWaterSafe": false,
+    "coldWaterSafe": true,
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b"
+  },
+  {
+    "id": 3,
+    "name": "CamelBak Eddy+",
+    "brand": "CamelBak",
+    "capacity": "600ml",
+    "material": "Plastic",
+    "price": 15,
+    "usageDuration": "2-4 years",
+    "hotWaterSafe": false,
+    "coldWaterSafe": true,
+    "image": "https://images.unsplash.com/photo-1590080877777-7c8d6d45c8c3"
+  },
+  {
+    "id": 4,
+    "name": "Contigo Autoseal",
+    "brand": "Contigo",
+    "capacity": "700ml",
+    "material": "Stainless Steel",
+    "price": 20,
+    "usageDuration": "4-8 years",
+    "hotWaterSafe": true,
+    "coldWaterSafe": true,
+    "image": "https://images.unsplash.com/photo-1616627980890-0d64d2f6c9e4"
+  },
+  {
+    "id": 5,
+    "name": "ThermoFlask Insulated",
+    "brand": "ThermoFlask",
+    "capacity": "1200ml",
+    "material": "Stainless Steel",
+    "price": 28,
+    "usageDuration": "5-10 years",
+    "hotWaterSafe": true,
+    "coldWaterSafe": true,
+    "image": "https://images.unsplash.com/photo-1620912189863-3c9c9d5a9c5e"
+  }
+]
